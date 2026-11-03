@@ -1,5 +1,8 @@
 # Axiom Do11y
 
+> [!IMPORTANT]
+> This repository is archived and no longer maintained. There is no replacement.
+
 Do11y is a documentation observability solution from [Axiom](https://axiom.co). It turns documentation usage into machine data. It streams behavioral events like the ones below from your docs site to Axiom in real time:
 
 - Page views
